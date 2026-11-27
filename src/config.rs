@@ -113,9 +113,9 @@ const CHARS: &[char] = &[
     'm', 'n', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z',
 ];
 
-// UDesk: placeholder until our own hbbs is deployed; set the server and its public key here.
-pub const RENDEZVOUS_SERVERS: &[&str] = &["udesk-server.invalid"];
-pub const RS_PUB_KEY: &str = "";
+// UDesk: our own hbbs/hbbr and its public key (id_ed25519.pub on the server).
+pub const RENDEZVOUS_SERVERS: &[&str] = &["desk.unext.studio"];
+pub const RS_PUB_KEY: &str = "6LqyVqgnEDth+L5vtpc6+BSrpKJVvM13Q1NJAfepUM0=";
 
 pub const RENDEZVOUS_PORT: i32 = 21116;
 pub const RELAY_PORT: i32 = 21117;
