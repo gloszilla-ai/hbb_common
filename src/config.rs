@@ -114,7 +114,7 @@ const CHARS: &[char] = &[
 ];
 
 // UDesk: our own hbbs/hbbr and its public key (id_ed25519.pub on the server).
-pub const RENDEZVOUS_SERVERS: &[&str] = &["desk.unext.studio"];
+pub const RENDEZVOUS_SERVERS: &[&str] = &["rs.unext.studio"];
 pub const RS_PUB_KEY: &str = "6LqyVqgnEDth+L5vtpc6+BSrpKJVvM13Q1NJAfepUM0=";
 
 pub const RENDEZVOUS_PORT: i32 = 21116;
